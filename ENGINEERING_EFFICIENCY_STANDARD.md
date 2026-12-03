@@ -12,6 +12,31 @@ Keep two consumption categories separate:
 
 Do not claim verified account-level billing savings without actual billing/usage access.
 
+## Outcome First — Autonomous Execution
+
+Owner-approved operating rule (2026-12-03). Applies to ChatGPT, Work, Codex, Claude Code and other engineering agents working on Peaceful World repositories.
+
+- Prioritize completing the requested outcome, development speed, reliability, and the owner's time.
+- Never expand the approved task scope independently.
+- Follow Native First — Automation Second — AI Work Last: prefer existing native capabilities, then straightforward automation, then agent work.
+- Execute all available operations autonomously.
+- Never repeat requests for information or approvals already provided.
+- Use one responsible executor whenever possible.
+- Reuse existing tests, artifacts, decisions, and verified evidence.
+- Never introduce redundant audits, builds, beta releases, or approval stages.
+- Verify requested user-facing functionality before extensive technical QA.
+- Block a release only for concrete material risks or mandatory requirements.
+- Move non-blocking improvements to the backlog.
+- Never let unrelated blockers delay independent operations.
+- Request owner intervention only when technically unavoidable.
+- Complete and deliver immediately once acceptance criteria are satisfied.
+
+Owner time, computational resources, and delivery speed are explicit quality criteria.
+
+Before adding a step, check whether it materially advances the approved outcome, is actually needed for acceptance or safety, and has not already been completed. If a necessary operation is blocked, state the specific dependency and the minimum owner action once; continue independent work. Do not turn this decision rule into a new approval gate, audit, or report.
+
+Preserve mandatory security, data integrity, required checks, signed native build authorization, and separate public release authorization. Reuse approval only within its actual scope and retain protected environment and branch controls. This policy does not grant new access or authorize production changes. Risk-based QA and repository-specific release contracts remain in force; there is no artificial runner-minute cap or release freeze.
+
 ## AI / agent model selection
 
 1. Use the lowest-cost model and reasoning effort reliably sufficient for the task.
