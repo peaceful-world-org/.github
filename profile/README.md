@@ -12,6 +12,18 @@ GitHub is our public working window: a place to see what we are building, what i
 
 ---
 
+## Global Peace Startup
+
+**Think like a startup. Build like a community. Act for humanity.**
+
+We are building a global peace startup: independent in thought, nonviolent in action. We welcome people who see a problem, propose a solution and take responsibility for useful work — from small contributions to independent project directions. We combine open collaboration, AI-assisted creation, research and responsible delivery. Our nonprofit mission comes before hierarchy, bureaucracy and growth for its own sake.
+
+**Our independence is not for sale.** Financial support does not buy decision-making power. We welcome donors and partners who share our mission while respecting our ethical and editorial independence.
+
+[Read our culture charter (EN / RU)](../CULTURE.md) · [Volunteer and build with us](../VOLUNTEER.md)
+
+---
+
 ## What we are building
 
 ### 5 Practice
