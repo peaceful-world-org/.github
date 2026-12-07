@@ -4,6 +4,12 @@ Peaceful World welcomes people who want to contribute practical skills to peace 
 
 You do **not** need to be a developer, and you do not need to make a long-term commitment. Small, finished contributions are often more useful than ambitious promises.
 
+## Our culture
+
+We are building a global peace startup, not a queue of people waiting for instructions. If you see a problem and can propose a useful solution, we welcome your initiative. Begin with a small contribution or propose an independent project direction; agree on the outcome, boundaries and review path before substantial work.
+
+We value autonomy, collaboration, public credit for contributions where appropriate, respect for volunteer time, and responsible delivery. Read our [Global Peace Startup Culture charter (EN / RU)](CULTURE.md).
+
 ## Start here
 
 - [Good first issues](https://github.com/peaceful-world-org/.github/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
